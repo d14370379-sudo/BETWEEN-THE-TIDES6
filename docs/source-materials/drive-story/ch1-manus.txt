@@ -1,0 +1,81 @@
+================================================================
+[CHAPTER_1] 第一章：意料外的會面 —— Oliver 篇 (預估遊玩時間: 5分鐘)
+================================================================
+
+[SCENE_1_1]
+[BG]: BG_University_Library_Afternoon (海飛絲大學圖書館閱讀區，午後陽光)
+[BGM]: BGM_Campus_Daily_Warm
+
+[NARRATOR]: 開學第三週，你發現無論在圖書館還是工作室走廊，總能「巧遇」Oliver。
+[NARRATOR]: 這天下午，他又抱著書走過來，手裡多拿著一罐你常喝的無糖拿鐵。
+
+[CHAR: Oliver | EXPR: shy_blush]
+[DIALOGUE: Oliver]: 「Evan 學長！好巧，我在販賣機不小心多按了一瓶……我不喝無糖的，你能幫我喝掉嗎？」
+
+[CHOICE_2] 面對過於刻意的巧遇：
+  -> [OPTION_A]: 「謝謝。不過無糖拿鐵和甜飲料不在同一排，下次想一起坐直接說就好。」
+     [EFFECT]: Gentle +1, Oliver_Affection +1
+     [CHAR: Oliver | EXPR: flustered_red]
+     [DIALOGUE: Oliver]: 「原、原來這麼明顯嗎？！我只是怕打擾學長……」
+  -> [OPTION_B]: 「這週你已經『順路』遇到我五次了。你記了我的課表？」
+     [EFFECT]: Cold +1, Oliver_Trust +1
+     [CHAR: Oliver | EXPR: apologetic_sad]
+     [DIALOGUE: Oliver]: 「……對不起，我只是想多見你幾面。如果讓你困擾，我以後不會了……」
+     [DIALOGUE: Evan]: 「……下不為例。咖啡我收下了。」
+  -> [OPTION_C]: 「這麼貼心？再這樣下去，我會誤會學弟在追我的。」（指尖輕擦過他的手背）
+     [EFFECT]: Flirty +1, Oliver_Affection +1
+     [CHAR: Oliver | EXPR: stunned_blush]
+     [DIALOGUE: Oliver]: 「……那、如果學長沒有誤會呢？」
+
+----------------------------------------------------------------
+
+[SCENE_1_2]
+[BG]: BG_Thames_Riverside_Night (倫敦泰晤士河畔步道夜晚，遠處倫敦眼燈光倒映河面)
+[BGM]: BGM_Confession_Piano_Strings
+[SFX]: SFX_River_Breeze
+
+[NARRATOR]: 評圖過關後的週末夜晚，你應邀與 Oliver 在泰晤士河畔散步。前幾天熬夜趕圖時，你曾在他筆記本裡意外瞥見一張去年的「大學重考補習班聽課證」。
+
+[CHAR: Oliver | EXPR: gentle_wistful]
+[DIALOGUE: Oliver]: 「Evan 學長，你喜歡看海嗎？我一直有個願望，希望能和最喜歡的人一起去海邊看日出。」
+
+[NARRATOR]: 「海」與「日出」落進耳裡，腦海深處閃過老樹與潮水的殘影，心口一陣緊縮。你下意識皺起眉。
+
+[CHAR: Oliver | EXPR: worried_teary]
+[DIALOGUE: Oliver]: 「學長？你怎麼了？是不是吹風著涼了？對不起，我不該拉你來吹冷風的……」
+
+[CHAR: Evan | EXPR: calm_sigh]
+[DIALOGUE: Evan]: 「我沒事，只是走神了。還有……我前幾天看到你筆記本裡的補習班聽課證了。你復讀了一年，對吧？」
+
+[CHAR: Oliver | EXPR: determined_teary]
+[DIALOGUE: Oliver]: 「……既然被學長發現了，我就不隱瞞了。開學那天並不是我們第一次見面。去年秋天我模考失利躲進那間咖啡廳，坐在靠窗畫圖的你，順手把紙巾推給了隔壁桌快哭出來的我。」
+[DIALOGUE: Oliver]: 「我復讀一年，就是為了考進這所學校再見到你。Evan，我喜歡你，是想一直陪在你身邊的那種喜歡。」
+
+[CHOICE_3] 回應 Oliver 的坦白與告白：
+  -> [OPTION_A]: 「笨蛋，哭什麼……有你在身邊我覺得很安心。我對你也有好感，只是需要一點時間整理好自己，可以嗎？」
+     [EFFECT]: Gentle +1, Oliver_Affection +2, Oliver_Trust +1
+     [CHAR: Oliver | EXPR: happy_tears]
+     [DIALOGUE: Oliver]: 「可以！多久都可以！」
+  -> [OPTION_B]: 「謝謝你這麼真誠。但復讀是你的人生決定，我不希望這份付出變成我的負擔，我現在還沒辦法給你承諾。」
+     [EFFECT]: Cold +1, Oliver_Trust +2
+     [CHAR: Oliver | EXPR: earnest_nod]
+     [DIALOGUE: Oliver]: 「……我明白了，你不欠我任何東西。讓我繼續以朋友的身分留在你身邊就好。」
+  -> [OPTION_C]: 「為了我復讀一年啊……這麼專情誰都會心動吧？不過現在給答案太快了，再讓我看看你的誠意。」
+     [EFFECT]: Flirty +1, Oliver_Affection +1, Oliver_Trust -1
+     [CHAR: Oliver | EXPR: hopeful_anxious]
+     [DIALOGUE: Oliver]: 「好……我會努力讓學長接受我的！」
+
+----------------------------------------------------------------
+
+[SCENE_1_3]
+[BG]: BG_Evan_Bedroom_Morning (Evan的公寓清晨)
+[SFX]: SFX_Email_Notification
+
+[NARRATOR]: 那一晚過後，你意識到「被熾熱地喜歡著」與「準備好去回應」是兩件不同的事。
+[NARRATOR]: 週一上午，教授轉發了一封倫敦室內樂團的秋季巡演視覺設計邀請信到你的信箱。
+[UI_POPUP]: 郵件標題：《弦與影》倫敦愛樂廳獨奏會主視覺設計｜特邀首席小提琴獨奏家：Adrian Laurent
+
+[CHAR: Evan | EXPR: pale_shock]
+[DIALOGUE: Evan]: 「……Adrian Laurent？他不是去維也納了嗎……怎麼會回來倫敦？」
+[SYSTEM_NOTICE]: 第一章《意料外的會面》結束｜解鎖線索：「前任的名字：Adrian Laurent」
+[NEXT_CHAPTER]: between_the_tides_manus_ch2.txt

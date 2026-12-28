@@ -1,0 +1,55 @@
+================================================================
+[CHAPTER_4] 第四章：海風吹來的答案 (預估遊玩時間: 5分鐘)
+================================================================
+
+[SCENE_4_1]
+[BG]: BG_Exhibition_Lobby_Night (展廳大廳夜晚，氣氛凝重而微妙)
+[BGM]: BGM_Crossroads_Tension
+[SFX]: SFX_Clock_Ticking
+
+[NARRATOR]: 展廳出口的空氣彷彿凝結了。Oliver 握緊了手裡的花束，Adrian 眉頭微蹙地盯著你肩上的大衣，而 Theodore 則維持著得體卻寸步不讓的微笑。
+
+[CHAR: Oliver | EXPR: nervous_alert]
+[DIALOGUE: Oliver]: 「Evan 學長，我聽說你今天參展，特地過來祝賀你……這兩位是？」
+
+[CHAR: Adrian | EXPR: cold_possessive]
+[DIALOGUE: Adrian]: 「我是他這次巡演的合作夥伴，也是他認識很多年的人。倒是這位學弟，未免跟得太緊了。」
+
+[CHAR: Theodore | EXPR: calm_diplomatic]
+[DIALOGUE: Theodore]: 「看來 Evan 在倫敦很受歡迎。不過今晚他忙了一整天，我正準備送他回去休息。」
+
+[CHOICE_8] 三人修羅場正面交鋒，你的態度是：
+  -> [OPTION_A]: 「謝謝你們今天特地過來。不過我確實有點累了，今天先各自回去吧，改天再約。」（溫和打圓場，不偏袒任何一方）
+     [EFFECT]: Gentle +1, Oliver_Trust +1, Adrian_Trust +1, Theodore_Trust +1
+     [NARRATOR]: 三人雖然各自心有不甘，但見你神色疲憊，最終還是默契地收斂鋒芒，各自道別。
+  -> [OPTION_B]: 「我的行程我自己會安排，不需要任何人替我做決定。今晚我想一個人靜一靜。」（冷靜劃清界線）
+     [EFFECT]: Cold +1, Oliver_Affection -1, Adrian_Trust +1, Theodore_Trust +1
+     [NARRATOR]: 你的果斷讓空氣瞬間安靜下來，三人只能點頭尊重你的決定，目送你獨自離開。
+  -> [OPTION_C]: 「大家都是對我很重要的人，這麼針鋒相對我可是會傷腦筋的。等我忙完這陣子，再一一補償你們好不好？」（曖昧安撫所有人）
+     [EFFECT]: Flirty +1, Oliver_Affection +1, Adrian_Affection +1, Theodore_Affection +1, Oliver_Trust -1, Adrian_Trust -1, Theodore_Trust -1
+     [NARRATOR]: 你的話讓三人的神色同時暗了幾分——心動的同時，一股不安的裂痕也在彼此之間悄然埋下。
+
+----------------------------------------------------------------
+
+[SCENE_4_2]
+[BG]: BG_White_Cliffs_Coast_Day (英格蘭南部白崖灣海岸，灰藍色潮水拍打礫石灘，岸邊矗立著一棵枝幹扭曲的老樹)
+[BGM]: BGM_Tide_Awakening_Orchestra
+[SFX]: SFX_Ocean_Waves_Loud, SFX_Wind_Gust
+
+[NARRATOR]: 聯展結束後的週末，你獨自搭上前往英格蘭南部的火車，來到了地圖上那個名字——「白崖灣」。
+[NARRATOR]: 站在海風呼嘯的礫石灘上，看著眼前那棵與照片、懷錶裡一模一樣的扭曲老樹，被封鎖十年的記憶終於如決堤般湧出。
+
+[CG]: CG_Memory_Flashback_Tree (十二歲的 Evan 與年少的 Theodore 在老樹下並肩看海，隨後父母爭吵與車禍雨夜的畫面閃過)
+
+[CHAR: Evan | EXPR: tearful_realization]
+[DIALOGUE: Evan]: 「……我想起來了。十二歲那年父母意外過世，我因為無法承受失去至親的痛苦，才在心理防衛機制下封閉了那段記憶……」
+
+[NARRATOR]: 海浪一遍遍沖刷著岸邊的礁石。你終於明白，為什麼這些年來你總是習慣用「溫柔的距離」、「冷靜的防備」或「漫不經心的曖昧」來武裝自己——因為你一直害怕再次經歷「擁有之後又徹底失去」的痛楚。
+
+[CHAR: Evan | EXPR: determined_calm]
+[DIALOGUE: Evan]: 「但逃避不會讓傷口癒合。Oliver 毫無保留的奔赴、Adrian 笨拙卻真誠的悔改、還有 Theodore 跨越十年的守候……他們都在用自己的方式告訴我，愛並不是一場註定失去的賭局。」
+
+[NARRATOR]: 夕陽將整片海面染成溫暖的琥珀色。你拿出手機，看著通訊錄裡的三個名字，第一次清楚地聽見了自己內心深處的聲音。
+
+[SYSTEM_NOTICE]: 第四章《海風吹來的答案》結束｜全線記憶已恢復｜即將進入最終章《潮流所向》結局判定
+[NEXT_CHAPTER]: between_the_tides_manus_ch5.txt

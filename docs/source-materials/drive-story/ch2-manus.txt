@@ -1,0 +1,89 @@
+================================================================
+[CHAPTER_2] 第二章：未完成的樂章 —— Adrian 篇 (預估遊玩時間: 5分鐘)
+================================================================
+
+[SCENE_2_1]
+[BG]: BG_Concert_Hall_Backstage (倫敦愛樂廳後台休息室，角落立著黑色小提琴盒)
+[BGM]: BGM_Tense_Strings_Reunion
+[SFX]: SFX_Violin_Tuning_Distant
+
+[NARRATOR]: 週三午後，你帶著初步設計稿來到倫敦愛樂廳對接。
+[NARRATOR]: 推開休息室的門，窗邊背對著門口的男人正低頭擦拭琴弓——微捲的深棕色短髮，還有那股令人難以忽視的壓迫感。
+
+[CHAR: Adrian | EXPR: cold_arrogant]
+[DIALOGUE: Adrian]: 「我說過，演出前兩小時不接受任何無關緊要的採訪——」
+
+[NARRATOR]: 他在轉身看清來人的瞬間驟然止聲，琴弓懸在半空，眼神裡閃過一絲來不及掩飾的震動。
+
+[CHAR: Evan | EXPR: guarded_calm]
+[DIALOGUE: Evan]: 「……好久不見，Adrian。我是這次巡演的視覺設計。」
+
+[CHAR: Adrian | EXPR: mocking_aloof]
+[DIALOGUE: Adrian]: 「海飛絲大學的設計系？沒想到你現在會接這種商業小案子，看來這幾年過得也挺普通。」
+
+[NARRATOR]: 兩年前，他也是用這樣高高在上的語氣，在維也納巡演前夕單方面留下一句「我離開對你比較好」，連讓你開口挽留的機會都沒給，便徹底切斷了聯繫。
+
+[CHOICE_4] 面對 Adrian 帶刺的開場白：
+  -> [OPTION_A]: 「案子不分大小，能把工作做好就行。這是初版主視覺草圖，你先過目。」
+     [EFFECT]: Gentle +1, Adrian_Trust +1
+     [CHAR: Adrian | EXPR: surprised_soft]
+     [DIALOGUE: Adrian]: 「……你倒是學會公私分明了。」
+  -> [OPTION_B]: 「如果首席獨奏家對我的專業有意見，現在就可以請主辦方換人，省得浪費彼此時間。」
+     [EFFECT]: Cold +1, Adrian_Affection +1
+     [CHAR: Adrian | EXPR: smirk_annoyed]
+     [DIALOGUE: Adrian]: 「脾氣見長啊，Evan。我可沒說不用你的設計。」
+  -> [OPTION_C]: 「畢竟不像某位大演奏家那麼忙，忙到連分手都只能留一張字條。怎麼，兩年不見，還是這麼愛口是心非？」
+     [EFFECT]: Flirty +1, Adrian_Affection +1, Adrian_Trust -1
+     [CHAR: Adrian | EXPR: flustered_glare]
+     [DIALOGUE: Adrian]: 「……閉嘴，看你的設計稿。」
+
+----------------------------------------------------------------
+
+[SCENE_2_2]
+[BG]: BG_Rehearsal_Room_Dusk (愛樂廳排練室傍晚，夕陽斜照木地板)
+[BGM]: BGM_Unfinished_Tide_Melody
+[SFX]: SFX_Rain_Outside_Light
+
+[NARRATOR]: 接連幾天的視覺會議裡，Adrian 嘴上總挑剔你色調太冷，卻在發現你熬夜胃痛時，默默讓助理送來溫熱的洋甘菊茶。
+[NARRATOR]: 這天傍晚，你在排練室外聽見一段陌生的琴聲——旋律像海潮般一次次湧上岸，卻總在即將抵達終點時突然斷裂。
+
+[CHAR: Evan | EXPR: curious_calm]
+[DIALOGUE: Evan]: 「這首曲子沒在演出曲目單上。沒有寫完嗎？」
+
+[CHAR: Adrian | EXPR: vulnerable_avert]
+[DIALOGUE: Adrian]: 「《潮聲》。兩年前剛到維也納時寫的……但結尾怎麼寫都不對，一直空著。」
+
+[NARRATOR]: 那段反覆折返的海潮旋律莫名撥動了你記憶深處的某根弦——潮濕的海風、老樹枝葉的沙沙聲，還有一股被孤立的委屈感。
+
+[CHAR: Evan | EXPR: serious_direct]
+[DIALOGUE: Evan]: 「Adrian，當年你一聲不響地離開，真正讓我無法接受的，從來不是你要去追逐事業。而是你連問都沒問過我願不願意一起承擔，就直接替我做了決定。」
+
+[CHAR: Adrian | EXPR: remorseful_low]
+[DIALOGUE: Adrian]: 「……因為那時候的我太懦弱了。我怕巡演壓力會拖垮我們，更怕你親眼看到我狼狽失敗的樣子。我以為只要先轉身，就不會輸得那麼難看……」
+[CHAR: Adrian | EXPR: sincere_plea]
+[DIALOGUE: Adrian]: 「對不起，Evan。我沒有資格要求你當場原諒我，但這一次……能不能別再把我推開？」
+
+[CHOICE_5] 回應 Adrian 的遲來道歉：
+  -> [OPTION_A]: 「過去的事沒辦法當作沒發生過，但既然現在要一起工作，我可以試著重新認識現在的你。」
+     [EFFECT]: Gentle +1, Adrian_Affection +1, Adrian_Trust +2
+     [CHAR: Adrian | EXPR: relieved_gentle]
+     [DIALOGUE: Adrian]: 「……好。這次我不會再擅自替你做任何決定。」
+  -> [OPTION_B]: 「道歉我收下了，但我們現在只是合作夥伴。至於以後會怎樣，看你之後的表現，而不是靠幾句話。」
+     [EFFECT]: Cold +1, Adrian_Trust +2
+     [CHAR: Adrian | EXPR: determined_accept]
+     [DIALOGUE: Adrian]: 「應該的。這是我欠你的，我有耐心等。」
+  -> [OPTION_C]: 「想重新追回前任可沒這麼容易，大演奏家。先把你那首《潮聲》的結尾寫出來，再來跟我談條件吧。」
+     [EFFECT]: Flirty +1, Adrian_Affection +2, Adrian_Trust -1
+     [CHAR: Adrian | EXPR: dark_smirk]
+     [DIALOGUE: Adrian]: 「……行，你記住了，我一定會寫完給你聽。」
+
+----------------------------------------------------------------
+
+[SCENE_2_3]
+[BG]: BG_Concert_Hall_Lobby_Night (愛樂廳大廳夜晚，水晶燈與贊助名單牆)
+[SFX]: SFX_Footsteps_Marble
+
+[NARRATOR]: 離開排練室經過大廳時，你的目光無意間掃過牆上的《倫敦秋季藝術與設計聯展》首席贊助名單——Ashford 家族基金會。
+[NARRATOR]: 就在這時，一名穿著剪裁考究深色大衣的金髮青年從貴賓室走出，與你擦肩而過時腳步微頓，溫和的灰藍色眼眸準確無誤地落在你身上，彷彿早已認出了你。
+[SYSTEM_NOTICE]: 第二章《未完成的樂章》結束｜解鎖線索：「未完成的曲子《潮聲》」、「似曾相識的金髮青年」
+[NEXT_CHAPTER]: between_the_tides_manus_ch3.txt

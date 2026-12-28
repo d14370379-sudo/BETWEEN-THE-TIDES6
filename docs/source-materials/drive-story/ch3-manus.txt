@@ -1,0 +1,87 @@
+================================================================
+[CHAPTER_3] 第三章：曾遺忘的童年 —— Theodore 篇 (預估遊玩時間: 5分鐘)
+================================================================
+
+[SCENE_3_1]
+[BG]: BG_Art_Exhibition_Hall_Day (倫敦秋季藝術與設計聯展展廳，挑高玻璃穹頂，陽光灑在建築模型上)
+[BGM]: BGM_Elegant_Gallery_Piano
+[SFX]: SFX_Gallery_Ambient
+
+[NARRATOR]: 週六上午，《倫敦秋季藝術與設計聯展》正式開幕。你受邀作為青年設計師代表出席，正站在自己的海岸建築裝置作品前調整銘牌。
+[NARRATOR]: 一道溫潤從容的男聲在身側響起，帶著英倫貴族特有的優雅腔調。
+
+[CHAR: Theodore | EXPR: gentle_smile]
+[DIALOGUE: Theodore]: 「把建築結構做得像退潮後的礁石，留出讓光影穿透的縫隙——這位設計師，你的作品很有生命力。」
+
+[NARRATOR]: 你轉過頭，認出他正是前幾天在愛樂廳大廳擦肩而過的金髮青年，也是本屆聯展首席贊助方「Ashford 家族基金會」的繼承人——Theodore Ashford。
+
+[CHAR: Evan | EXPR: polite_surprised]
+[DIALOGUE: Evan]: 「謝謝誇獎，Ashford 先生。我是這件作品的作者，Evan Hayes。」
+
+[CHAR: Theodore | EXPR: nostalgic_warm]
+[DIALOGUE: Theodore]: 「叫我 Theodore 就好，Evan。其實……我注意這件作品很久了。這片弧形海岸線的輪廓，很像英格蘭南部『白崖灣』的景色。」
+
+[CHOICE_6] 回應 Theodore 對作品與海岸的敏銳洞察：
+  -> [OPTION_A]: 「沒想到你連冷門海岸的地形都這麼熟悉。其實這只是我憑著模糊的直覺畫出來的輪廓。」
+     [EFFECT]: Gentle +1, Theodore_Trust +1
+     [CHAR: Theodore | EXPR: soft_smile]
+     [DIALOGUE: Theodore]: 「有時候，直覺比記憶更誠實。」
+  -> [OPTION_B]: 「感謝贊助方的賞識。不過設計靈感大多來自圖庫參考，應該只是巧合。」
+     [EFFECT]: Cold +1, Theodore_Affection +1
+     [CHAR: Theodore | EXPR: amused_gentle]
+     [DIALOGUE: Theodore]: 「你還是跟以前一樣，習慣把所有事都歸結為『巧合』。」
+  -> [OPTION_C]: 「看來 Ashford 先生對我的作品——或者說對我這個人，做了不少功課？」
+     [EFFECT]: Flirty +1, Theodore_Affection +1, Theodore_Trust -1
+     [CHAR: Theodore | EXPR: chuckle_warm]
+     [DIALOGUE: Theodore]: 「如果我說是，你會覺得被冒犯嗎？」
+
+----------------------------------------------------------------
+
+[SCENE_3_2]
+[BG]: BG_Exhibition_VIP_Terrace (展廳二樓露台午後，俯瞰倫敦街景，桌上放著紅茶與一只舊懷錶)
+[BGM]: BGM_Childhood_Memory_MusicBox
+[SFX]: SFX_Soft_Wind_Chimes
+
+[NARRATOR]: 避開展廳喧囂，Theodore 邀請你到二樓露台喝杯紅茶。他從大衣口袋取出一只銀色舊懷錶放在桌上，錶蓋內側刻著一棵扭曲老樹的圖案，旁邊還有一行細小的縮寫：「E & T」。
+
+[CHAR: Evan | EXPR: shocked_stare]
+[DIALOGUE: Evan]: 「……這棵樹的形狀……跟我之前在圖庫裡看到的那張海岸照片一模一樣！」
+
+[NARRATOR]: 太陽穴突如其來地劇烈抽痛，零碎的畫面在腦海炸開——海浪聲、少年的笑聲、還有一場傾盆大雨中的急促腳步聲。你扶住額頭，呼吸變得急促。
+
+[CHAR: Theodore | EXPR: concerned_gentle]
+[DIALOGUE: Theodore]: 「Evan！別硬想，先深呼吸。對不起，我不該這麼突然拿出來刺激你。」
+
+[CHAR: Evan | EXPR: breathless_confused]
+[DIALOGUE: Evan]: 「……你到底是誰？為什麼會有這只懷錶？還有那個縮寫……」
+
+[CHAR: Theodore | EXPR: tender_sorrow]
+[DIALOGUE: Theodore]: 「十二歲那年夏天，在白崖灣的老樹下，是你把這只懷錶塞進我手裡，說等我們長大後要一起蓋一座看得到海的房子。」
+[DIALOGUE: Theodore]: 「後來你家發生變故、搬離小鎮，聽說你因為一場高燒與心理創傷，忘記了十二歲以前的所有事。我花了很多年才在倫敦重新找到你……但我一直不敢貿然打擾，怕你還沒準備好。」
+
+[CHOICE_7] 面對 Theodore 揭開的童年過往：
+  -> [OPTION_A]: 「原來……我心裡那塊空缺的記憶，一直都有你在等著。謝謝你沒有逼我立刻想起來。」
+     [EFFECT]: Gentle +1, Theodore_Affection +2, Theodore_Trust +1
+     [CHAR: Theodore | EXPR: moved_warm]
+     [DIALOGUE: Theodore]: 「無論你想不起來也沒關係，我們可以重新創造新的回憶。」
+  -> [OPTION_B]: 「我現在確實什麼都記不起來。對我來說，現在的你依然是個剛認識的陌生人，我需要時間消化。」
+     [EFFECT]: Cold +1, Theodore_Trust +2
+     [CHAR: Theodore | EXPR: respectful_nod]
+     [DIALOGUE: Theodore]: 「我完全理解。你不需要為了過去的承諾感到任何壓力，我就在這裡，不急。」
+  -> [OPTION_C]: 「青梅竹馬久別重逢啊……這劇本聽起來挺浪漫的。那位小時候的我，當年有沒有順便把心也留給你？」
+     [EFFECT]: Flirty +1, Theodore_Affection +1, Theodore_Trust -1
+     [CHAR: Theodore | EXPR: gentle_helpless]
+     [DIALOGUE: Theodore]: 「你長大後變得這麼會捉弄人，倒是我沒料到的。」
+
+----------------------------------------------------------------
+
+[SCENE_3_3]
+[BG]: BG_Exhibition_Hall_Dusk (展廳黃昏，人群漸散)
+[SFX]: SFX_Footsteps_Approach
+
+[NARRATOR]: 黃昏時分，你準備離開展廳，卻在出口大廳迎面撞見了兩道意想不到的身影——
+[NARRATOR]: 抱著花束前來祝賀你參展的 Oliver，以及受基金會之邀前來商談閉幕演出的 Adrian，兩人正巧同時停在距離你不到五步的地方。
+[NARRATOR]: 緊接著，Theodore 拿著你的外套從身後走來，自然地披在你的肩上。三道截然不同的目光在空氣中無聲交匯。
+
+[SYSTEM_NOTICE]: 第三章《曾遺忘的童年》結束｜解鎖人物：Theodore Ashford｜解鎖線索：「刻著老樹與 E&T 的銀懷錶」
+[NEXT_CHAPTER]: between_the_tides_manus_ch4.txt
