@@ -1,14 +1,25 @@
-# 潮聲之間
+# 潮聲之間（Between the Tides）
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+這是《潮聲之間》的精簡遊戲原始檔，保留可遊玩前端、劇情、角色立繪、背景、音效、樣式與 GitHub Pages 建置設定。
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+## 本機安裝
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+```bash
+pnpm install
+pnpm check
+pnpm dev:static
+```
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
+## 建置靜態網站
 
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+```bash
+pnpm build:static
+```
+
+建置輸出位於 `dist/public/`。
+
+## GitHub Pages
+
+本包已包含 `.github/workflows/deploy.yml`。請將本資料夾內容上傳到 repository 根目錄，並在 GitHub 的 Settings → Pages 將來源設為 GitHub Actions。
+
+目前 Vite base 路徑設定為 `BETWEEN-THE-TIDES6`；如果 repository 名稱不同，請同步修改 `vite.config.ts` 中的 base 路徑。
